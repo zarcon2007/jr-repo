@@ -1,5 +1,4 @@
 # jr-repo
 
-Test
-Test2
-Test3
+Тестовый проект в курсе Университета JavaRush
+AI Native Developer
